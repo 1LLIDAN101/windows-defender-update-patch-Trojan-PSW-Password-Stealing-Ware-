@@ -1,5 +1,4 @@
-# CloudSync.py - Official Microsoft Partner™ Cloud Sync Module v9.2
-# Licensed under MIT. For authorized use only. Do not distribute.
+
 import os
 import shutil
 import sqlite3
